@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Memento" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+    </style>
+</resources>
